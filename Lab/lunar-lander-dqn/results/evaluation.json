@@ -1,0 +1,11 @@
+{
+  "episodes": 100,
+  "mean_reward": 225.4831509627789,
+  "std_reward": 52.6251983490138,
+  "min_reward": -28.046546732616804,
+  "max_reward": 290.7400262111454,
+  "fraction_reward_ge_200": 0.9,
+  "meets_mean_200": true,
+  "seed": 300000,
+  "model": "checkpoints/best_model.pth"
+}

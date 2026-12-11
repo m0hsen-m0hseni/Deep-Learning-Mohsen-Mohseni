@@ -1,0 +1,11 @@
+{
+  "episodes": 100,
+  "mean_reward": -194.8960449004279,
+  "std_reward": 104.96643744250323,
+  "min_reward": -488.7660723786502,
+  "max_reward": -2.0863809859298215,
+  "fraction_reward_ge_200": 0.0,
+  "meets_mean_200": false,
+  "seed": 300000,
+  "model": null
+}

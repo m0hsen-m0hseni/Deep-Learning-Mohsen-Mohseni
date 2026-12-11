@@ -1,0 +1,17 @@
+{
+  "episodes": 2000,
+  "seed": 42,
+  "device": "cpu",
+  "lr": 0.0005,
+  "batch_size": 64,
+  "warmup": 1000,
+  "decay_steps": 100000,
+  "train_every": 4,
+  "save_every": 50,
+  "eval_every": 50,
+  "val_episodes": 20,
+  "early_stop": true,
+  "output_dir": "results",
+  "checkpoint_dir": "checkpoints",
+  "resolved_device": "cpu"
+}
